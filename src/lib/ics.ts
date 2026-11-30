@@ -379,7 +379,14 @@ export function parseIcs(text: string, options: ParseIcsOptions = {}): ParsedCal
     )
 
     const uid = eventUid(raw, startValue.date, summary)
-    const occurrences = occurrencesFor(startValue.date, rule, timeZone, windowStart, windowEnd)
+    // A UTC event must keep its UTC wall clock across DST. Only floating times
+    // fall back to the viewer's zone.
+    const startZone = startProp.params.TZID
+      ? normalizeTimeZone(startProp.params.TZID, timeZone)
+      : /Z$/i.test(startProp.value.trim())
+        ? 'UTC'
+        : timeZone
+    const occurrences = occurrencesFor(startValue.date, rule, startZone, windowStart, windowEnd)
 
     for (const occurrence of occurrences) {
       if (overrides.has(`${uid}|${occurrence.toISOString()}`)) continue

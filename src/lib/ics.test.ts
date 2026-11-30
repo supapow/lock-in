@@ -73,6 +73,24 @@ END:VEVENT`),
     ])
   })
 
+  test('keeps UTC recurrences at the same UTC time across DST', () => {
+    const events = parseIcs(
+      calendar(`BEGIN:VEVENT
+UID:dst-1
+DTSTART:20270325T090000Z
+DTEND:20270325T093000Z
+RRULE:FREQ=WEEKLY;COUNT=3
+SUMMARY:UTC standup
+END:VEVENT`),
+      { now: new Date('2027-03-24T08:00:00.000Z'), timeZone: 'Europe/Stockholm' },
+    )
+    expect(events.map((event) => event.start.toISOString())).toEqual([
+      '2027-03-25T09:00:00.000Z',
+      '2027-04-01T09:00:00.000Z',
+      '2027-04-08T09:00:00.000Z',
+    ])
+  })
+
   test('skips cancelled events and respects UNTIL', () => {
     const events = parseIcs(
       calendar(`BEGIN:VEVENT
