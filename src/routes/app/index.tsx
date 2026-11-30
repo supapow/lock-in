@@ -14,6 +14,7 @@ import {
   Zap,
 } from 'lucide-react'
 import { CreateLockInForm } from '#/components/lockin/create-form'
+import { ProviderMark } from '#/components/lockin/connect-calendar'
 import { RecentList, UpcomingList } from '#/components/lockin/upcoming-list'
 import { Button, Card, Kicker, LinkButton, StatusPill } from '#/components/ui'
 import { updateSettingsFn } from '#/server/lockins'
@@ -231,9 +232,11 @@ function CalendarStrip({
             </p>
             <Link
               to="/app/calendar"
+              search={{ connect: 'google' }}
               className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-acid hover:text-acid-deep"
             >
-              Connect a calendar <ArrowRight className="size-3.5" />
+              <ProviderMark provider="google" className="size-3" />
+              Add Google Calendar <ArrowRight className="size-3.5" />
             </Link>
           </div>
         </div>
