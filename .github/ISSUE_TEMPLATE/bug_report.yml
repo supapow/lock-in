@@ -1,0 +1,42 @@
+name: Bug report
+description: Something is broken in the starter.
+title: "[bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, `.env.local` values, database URLs or personal data.
+  - type: textarea
+    id: current
+    attributes:
+      label: What happened?
+      description: The behavior you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, browser, Bun version and whether it is local or Vercel.
+      placeholder: macOS 15, Chrome 137, Bun 1.4.2, local
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Redact secrets and personal data before pasting.
+      render: shell
+    validations:
+      required: false
