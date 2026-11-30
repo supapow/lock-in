@@ -12,6 +12,8 @@ over the window when something actually matters.
 
 ![The Lock in! landing page](docs/hero.png)
 
+![A full-screen lock in takeover](docs/overlay.png)
+
 > Status: web beta. The overlay takes over the app window and holds the screen
 > awake; a browser can't block Cmd-Tab. Native Mac and iOS shells with App
 > Intents are the next milestone. Intel and Apple Silicon are both supported
