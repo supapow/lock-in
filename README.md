@@ -154,6 +154,12 @@ zone. Tokens are stored as SHA-256 hashes and can be revoked at any time.
 
 ## Calendar feeds
 
+![Add Google Calendar](docs/calendar.png)
+
+The Calendar page has an **Add Google Calendar** button that opens the exact
+setting Google hides, with the same guided flow for Outlook and iCloud. Paste
+the secret iCal address once; after that it is read-only and automatic.
+
 Use the calendar's **secret iCal address**:
 
 - **Google Calendar** — Settings → the calendar → “Secret address in iCal format”.
