@@ -126,18 +126,9 @@ export function LockOverlay({
   }, [])
 
   useEffect(() => {
-    if (!soundOn) return
-    let stop = () => {}
-    let cancelled = false
-    void unlockAudio().then((ok) => {
-      setCanPlay(ok)
-      if (ok && !cancelled) stop = startAlarm()
-    })
-    return () => {
-      cancelled = true
-      stop()
-    }
-  }, [soundOn])
+    if (!soundOn || !canPlay) return
+    return startAlarm()
+  }, [soundOn, canPlay])
 
   const startsIn = lock.startsAt ? lock.startsAt.getTime() - now.getTime() : null
   const isMeeting = lock.kind === 'meeting'
