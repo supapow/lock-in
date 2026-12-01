@@ -100,9 +100,9 @@ function CalendarPage() {
       <Kicker>Calendar</Kicker>
       <h1 className="mt-2 font-display text-4xl leading-none sm:text-5xl">Feed the machine.</h1>
       <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-        Connect the calendar you already use. Lock in! reads a published feed — no OAuth dance,
-        no write access, no inbox. Meetings, recurring standups and video links become takeovers
-        with your lead time applied.
+        Connect the calendar you already use. The button opens the exact Google setting; paste the
+        read-only link once. No write access, no inbox. Meetings, recurring standups and video
+        links become takeovers with your lead time applied.
       </p>
 
       <div className="mt-6 flex flex-wrap gap-2">

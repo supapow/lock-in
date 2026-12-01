@@ -68,7 +68,7 @@ const FAQ = [
   },
   {
     q: 'How does the calendar connection work?',
-    a: 'Paste the secret iCal address from Google Calendar, Outlook or iCloud. Read-only, no OAuth, no access to your inbox. We import the next 45 days, expand recurring meetings, and pull out video-call links automatically.',
+    a: 'Paste the secret iCal address from Google Calendar, Outlook or iCloud. Read-only, no access to your inbox. We import the next 45 days, expand recurring meetings, and pull out video-call links automatically.',
   },
   {
     q: 'How does Siri work without a native app?',
@@ -365,7 +365,7 @@ function Landing() {
               Never <span className="text-acid">miss again.</span>
             </h2>
             <p className="mt-6 max-w-lg text-base leading-7 text-muted">
-              No OAuth dance. Paste the read-only iCal address your calendar already publishes.
+              One read-only link. Paste the iCal address your calendar already publishes.
               Lock in! imports the next 45 days, expands recurring events, finds the Zoom, Meet
               or Teams link, and schedules the takeover before the call.
             </p>

@@ -4,7 +4,7 @@
 messages and reminders — on Mac, iPhone and iPad, from one web app.
 
 Lock in! is a web-native answer to full-screen reminder apps: no install to
-start, calendar sync without OAuth, a Siri shortcut, and an alarm that takes
+start, calendar sync from a read-only iCal feed, a Siri shortcut, and an alarm that takes
 over the window when something actually matters.
 
 **Live beta:** <https://lock-in-jade-one.vercel.app> · **Repo:**
